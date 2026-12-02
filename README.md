@@ -27,9 +27,9 @@ The launch strategy follows a "Credibility Before Visibility" doctrine across a 
 🎯 Roles & Responsibilities
  * Ahmed: Project leadership, content creation, and video montage/editing.
  * Kareem: Content calendar planning and content creation.
- * Sama: Content creation and content revision/editing.
+ * Sama: Content creation and content revision/editing,ad managing.
  * Demiana: Content revision and voice acting.
- * Belal: Prototyping (e.g., rapid early versions/prototypes for testing and execution).
+ * Belal: Prototyping (e.g., rapid early versions/prototypes for testing and execution) and content revision.
 
    
 📊 KPIs
