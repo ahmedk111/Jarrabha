@@ -33,15 +33,6 @@ The launch strategy follows a "Credibility Before Visibility" doctrine across a 
 
    
 📊 KPIs
-5S Year 1 Strategic Targets
-| Pillar | Target KPIs |
-|---|---|
-| SELL | 570,000 EGP Y1 gross revenue; 25 B2B clients purchasing 380 packages; 2,300 vetted students activated; 178,500 EGP Y1 net profit by Q4 |
-| SERVE | CSAT ≥ 92% across B2B clients; ≤ 48-hour task completion; 95% AI matching accuracy; support response < 15 minutes; revision rate < 5% |
-| SPEAK | Ambassador networks across 10 major universities; ≥ 6.5% engagement rate on Facebook & Instagram; 5,000+ student lead database; 24 verified success stories/year |
-| SAVE | Reduce B2B CAC by 35%; save SME clients up to 60% in operational/hiring costs; 30% of acquisition via organic word-of-mouth |
-| SIZZLE | 1,500+ verified digital badges endorsed by real companies in Year 1; official adoption as an employability benchmark across university career centers |
-Measured Campaign Results (Organic vs. Awareness Ad)
 | Metric | Organic Reach (Within a Week) | Awareness Ad (After 3 Days) |
 |---|---|---|
 | Views | 1,130 (↑ 100%) | 82,300 (↑ 3Kx) |
